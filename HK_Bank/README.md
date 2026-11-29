@@ -14,7 +14,6 @@
 | CEB | `everbright.com` | 光大控股，香港总部及跨境业务 |
 | CMB | `cmbi.com.hk` | 招银国际（香港） |
 | CMB | `cmbwinglungbank.com` | 招商永隆，原有规则保留 |
-| ICBC | `icbcasia.com` | 工银亚洲 |
 | ICBC | `icbci.com.hk` | 工银国际（香港） |
 
 工银亚洲 `icbc-asia.icbc.com.cn`、`mobilehk.icbc.com.cn` 也归入此组，并从 CN_Bank 移除对应精确规则。HK_Bank 必须放在 CN_Bank 之前，才能优先于大陆规则的 `icbc.com.cn` 后缀匹配。
