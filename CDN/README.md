@@ -17,4 +17,4 @@ RULE-SET,CDN,DIRECT
 
 放在需要覆盖的代理规则及 Final / MATCH 之前。若需要继续拦截广告或统计请求，将相应拦截规则放在 CDN 之前。配合 ChinaMax 使用时，飞书域名已由 ChinaMax 与本组共同覆盖，无需单独订阅 Feishu。
 
-本组已补充 Apple 国内基础及天气服务（`apple.cn`、`weatherkit.apple.com`、`bag.itunes.apple.com`、`amp-api-edge.apps.apple.com`、`amp-api.apps.apple.com`）以保证直连，其余 Apple、Google 策略仍由对应规则集覆盖；Claude 规则集已移除泛匹配 `DOMAIN-KEYWORD,sentry`，保留 `DOMAIN-SUFFIX,sentry.io`。
+本组已补充 Apple 国内基础及天气服务（`apple.cn`、`weatherkit.apple.com`、`bag.itunes.apple.com`、`amp-api-edge.apps.apple.com`、`amp-api.apps.apple.com`）以保证直连，其余 Apple、Google 策略仍由对应规则集覆盖；Claude 规则集已移除泛匹配 `DOMAIN-KEYWORD,sentry`，保留 `DOMAIN-SUFFIX,sentry.io` 与 `DOMAIN-SUFFIX,sentry-cdn.com`。
